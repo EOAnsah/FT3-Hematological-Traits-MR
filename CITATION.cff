@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite this repository and the associated manuscript."
+title: "FT3 and Hematological Traits: Mendelian Randomization"
+type: software
+authors:
+  - family-names: Ansah
+    given-names: Emmanuel Owusu
+version: 1.0.0
+abstract: "Analytical code accompanying a bidirectional and multivariable Mendelian randomization study of free triiodothyronine and hematological traits."
+keywords:
+  - Mendelian randomization
+  - Free triiodothyronine
+  - Hematological traits
+  - Genetic epidemiology
+  - Multivariable Mendelian randomization
+  - CAUSE
+
+license: MIT

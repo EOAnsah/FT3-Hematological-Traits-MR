@@ -1,0 +1,33 @@
+Trait	Dataset_ID_or_Filename	Source	Study	Ancestry	Sample_Size	Source_URL	Analytical_Application
+Free triiodothyronine (FT3)		ThyroidOmics	Sterenborg et al., 2024	European	59061	https://thyroidomics.com/	Forward MR; reverse MR; CAUSE; MVMR
+Free thyroxine (FT4)		ThyroidOmics	Thyroid hormone GWAS	European		https://thyroidomics.com/	MVMR
+Thyroid-stimulating hormone (TSH)		ThyroidOmics	Thyroid hormone GWAS	European		https://thyroidomics.com/	MVMR
+Mean platelet volume	ebi-a-GCST004599	IEU OpenGWAS	Astle et al., 2016	European		https://opengwas.io/	Hematological trait MR
+Eosinophil percentage	ebi-a-GCST004600	IEU OpenGWAS	Astle et al., 2016	European		https://opengwas.io/	Hematological trait MR
+Red blood cell count	ebi-a-GCST004601	IEU OpenGWAS	Astle et al., 2016	European		https://opengwas.io/	Hematological trait MR
+Mean corpuscular volume	ebi-a-GCST004602	IEU OpenGWAS	Astle et al., 2016	European		https://opengwas.io/	Hematological trait MR
+Platelet count	ebi-a-GCST004603	IEU OpenGWAS	Astle et al., 2016	European		https://opengwas.io/	Hematological trait MR
+Hematocrit	ebi-a-GCST004604	IEU OpenGWAS	Astle et al., 2016	European		https://opengwas.io/	Hematological trait MR
+Mean corpuscular hemoglobin concentration	ebi-a-GCST004605	IEU OpenGWAS	Astle et al., 2016	European		https://opengwas.io/	Hematological trait MR
+Eosinophil count	ebi-a-GCST004606	IEU OpenGWAS	Astle et al., 2016	European		https://opengwas.io/	Hematological trait MR
+Plateletcrit	ebi-a-GCST004607	IEU OpenGWAS	Astle et al., 2016	European		https://opengwas.io/	Hematological trait MR
+Monocyte percentage	ebi-a-GCST004609	IEU OpenGWAS	Astle et al., 2016	European		https://opengwas.io/	Hematological trait MR
+White blood cell count	ebi-a-GCST004610	IEU OpenGWAS	Astle et al., 2016	European		https://opengwas.io/	Hematological trait MR
+High light scatter reticulocyte count	ebi-a-GCST004611	IEU OpenGWAS	Astle et al., 2016	European		https://opengwas.io/	Hematological trait MR
+High light scatter reticulocyte percentage	ebi-a-GCST004612	IEU OpenGWAS	Astle et al., 2016	European		https://opengwas.io/	Hematological trait MR
+Hemoglobin concentration	ebi-a-GCST004615	IEU OpenGWAS	Astle et al., 2016	European		https://opengwas.io/	Hematological trait MR
+Reticulocyte fraction	ebi-a-GCST004619	IEU OpenGWAS	Astle et al., 2016	European		https://opengwas.io/	Hematological trait MR
+Sum of basophil and neutrophil counts	ebi-a-GCST004620	IEU OpenGWAS	Astle et al., 2016	European		https://opengwas.io/	Hematological trait MR
+Red cell distribution width	ebi-a-GCST004621	IEU OpenGWAS	Astle et al., 2016	European		https://opengwas.io/	Hematological trait MR
+Reticulocyte count	ebi-a-GCST004622	IEU OpenGWAS	Astle et al., 2016	European		https://opengwas.io/	Hematological trait MR
+Sum of eosinophil and basophil counts	ebi-a-GCST004624	IEU OpenGWAS	Astle et al., 2016	European		https://opengwas.io/	Hematological trait MR
+Monocyte count	ebi-a-GCST004625	IEU OpenGWAS	Astle et al., 2016	European		https://opengwas.io/	Hematological trait MR
+Lymphocyte count	ebi-a-GCST004627	IEU OpenGWAS	Astle et al., 2016	European		https://opengwas.io/	Hematological trait MR
+Immature reticulocyte fraction	ebi-a-GCST004628	IEU OpenGWAS	Astle et al., 2016	European		https://opengwas.io/	Hematological trait MR
+Basophil percentage	ebi-a-GCST004631	IEU OpenGWAS	Astle et al., 2016	European		https://opengwas.io/	Hematological trait MR
+Neutrophil percentage	ebi-a-GCST004633	IEU OpenGWAS	Astle et al., 2016	European		https://opengwas.io/	Hematological trait MR
+Platelet distribution width	ebi-a-GCST90002401	IEU OpenGWAS	Vuckovic et al., 2020	European	408112	https://opengwas.io/	Forward MR
+Hemoglobin concentration	hgb_N172925_narrow_form.tsv.gz	Wellcome Sanger Institute	Astle et al., 2016	European	172925	https://ftp.sanger.ac.uk/pub/project/humgen/summary_statistics/human/2017-12-12/hematological_traits/	CAUSE
+Hematocrit	hct_N173039_narrow_form.tsv.gz	Wellcome Sanger Institute	Astle et al., 2016	European	173039	https://ftp.sanger.ac.uk/pub/project/humgen/summary_statistics/human/2017-12-12/hematological_traits/	CAUSE
+Red blood cell count	rbc_N172952_narrow_form.tsv.gz	Wellcome Sanger Institute	Astle et al., 2016	European	172952	https://ftp.sanger.ac.uk/pub/project/humgen/summary_statistics/human/2017-12-12/hematological_traits/	CAUSE
+Linkage disequilibrium reference	1000 Genomes EUR	1000 Genomes Project	1000 Genomes Project Consortium	European	503	https://www.internationalgenome.org/	LD clumping and locus-exclusion analyses

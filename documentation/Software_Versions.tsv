@@ -1,0 +1,22 @@
+Software	Recorded_Version
+R	4.4.0
+TwoSampleMR	0.7.9
+ieugwasr	1.1.0
+MRPRESSO	1.0
+MVMR	0.4.4
+MendelianRandomization	0.10.0
+cause	1.2.0.335
+mixsqp	0.3.54
+ashr	2.2.63
+loo	2.8.0
+RcppParallel	5.1.11.2
+data.table	1.18.2.1
+biomaRt	2.62.1
+PLINK	1.90b6.21
+BEDTools	2.31.1
+Python (LDSC)	3.9.23
+NumPy (LDSC)	1.23.5
+pandas (LDSC)	1.5.3
+SciPy (LDSC)	1.10.1
+CAUSE GitHub commit	6257e6c
+LDSC GitHub commit	6c673952cee74bd5c57aef1555a03b1c015399a0

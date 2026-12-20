@@ -1,0 +1,47 @@
+# Authentication and local configuration
+.env
+.env.*
+.Renviron
+*.pem
+*.key
+credentials*
+secrets*
+
+# R session files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+*.rds
+*.RDS
+*.RData
+
+# Python temporary files
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Raw data and reference panels
+data/
+DATASET/
+reference/
+*.gz
+*.zip
+*.tar
+*.bed
+*.bim
+*.fam
+*.vcf
+
+# Local results and private recovery materials
+results/
+Outputs/
+Code_Recovery_Private/
+/Validation/
+fonts/
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db

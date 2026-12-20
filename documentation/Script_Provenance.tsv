@@ -1,0 +1,27 @@
+Script	Provenance	Syntax_Status	Validation_Limitation
+scripts/02_forward_MR/01_forward_MR.R	Reconstructed from original analytical records	PASS	Selected results validated; stochastic results differ
+scripts/02_forward_MR/02_forward_MR_PRESSO.R	Reconstructed from original analytical records	PASS	Selected results validated; stochastic results differ
+scripts/03_reverse_MR/01_extract_reverse_instruments.R	Recovered from original console transcript	PASS	Complete numerical equivalence not verified
+scripts/03_reverse_MR/02_reverse_MR.R	Reconstructed from original analytical records	PASS	Numerical equivalence not independently tested
+scripts/03_reverse_MR/03_reverse_MR_PRESSO.R	Reconstructed from original analytical records	PASS	Numerical equivalence not independently tested
+scripts/04_reverse_locus_exclusion/01_locus_exclusion_MR.R	Reconstructed from original analytical records	PASS	Numerical equivalence not independently tested
+scripts/05_CAUSE/Step02B1_Clean_Blood_GWAS.py	Original saved script	PASS	Not independently rerun during repository preparation
+scripts/05_CAUSE/Step03B_Validate_GWAS.py	Original saved script	PASS	Not independently rerun during repository preparation
+scripts/05_CAUSE/Step04A_Partition_GWAS.py	Original saved script	PASS	Not independently rerun during repository preparation
+scripts/05_CAUSE/Step04B_Harmonize_GWAS.py	Original saved script	PASS	Not independently rerun during repository preparation
+scripts/05_CAUSE/Step05A_Prepare_CAUSE.py	Original script with portability adjustments	PASS	Runtime portability not independently tested
+scripts/05_CAUSE/Step05B_LD_Clumping.py	Original script with portability adjustments	PASS	Runtime portability not independently tested
+scripts/05_CAUSE/Step05C_06A_Fit_CAUSE.R	Reconstructed from original analytical records	PASS	Numerical equivalence not independently tested
+scripts/05_CAUSE/Step06C_Export_Final_Results.R	Checkpoint-export utility	PASS	Requires archived analytical objects; no re-estimation
+scripts/06_MVMR/01_Export_MVMR_Checkpoints.R	Checkpoint-export utility	PASS	Requires archived analytical objects; no re-estimation
+scripts/06_MVMR/functions/qmin_core.R	Recovered from original command history	PASS	Syntax repairs; numerical equivalence not retested
+scripts/06_MVMR/ldsc/07B8B_consolidate_cross_trait.py	Original saved script	PASS	Not independently rerun during repository preparation
+scripts/06_MVMR/ldsc/07B9_sampling_sensitivity.py	Original saved script	PASS	Not independently rerun during repository preparation
+scripts/07_seven_SNP_sensitivity/01_seven_SNP_sensitivity.R	Recovered from original command history	PASS	Syntax repairs; numerical equivalence not retested
+scripts/08_figures_and_tables/forward_MR/figure_1_ft3_mr_workflow_updated.py	Original script with portability adjustments	PASS	Runtime portability not independently tested
+scripts/08_figures_and_tables/forward_MR/figure_2_ft3_forest_plot_revised.py	Original script with portability adjustments	PASS	Runtime portability not independently tested
+scripts/08_figures_and_tables/forward_MR/figure_3_ft3_mr_method_comparison.py	Original script with portability adjustments	PASS	Runtime portability not independently tested
+scripts/08_figures_and_tables/forward_MR/figure_3_ft3_mr_method_comparison_fixed.py	Original script with portability adjustments	PASS	Runtime portability not independently tested
+scripts/08_figures_and_tables/study_design/Figure_01_MR_Study_Design.py	Original script with portability adjustments	PASS	Runtime portability not independently tested
+scripts/validation/original/Step04_Inspect_FT3_Workspace.R	Original saved script	PASS	Not independently rerun during repository preparation
+scripts/validation/original/Step05_Validate_Primary_IVW.R	Original saved script	PASS	Not independently rerun during repository preparation
